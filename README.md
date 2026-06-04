@@ -1,7 +1,5 @@
 # Trimr - URL Shortener Extension  
 
-[Demo Video](https://drive.google.com/file/d/1lUZyXMsSRE2FsEVL20uqNLAW0moyTOCS/view?usp=sharing)  
-
 A lightweight Chromium-based browser extension that shortens long URLs with custom alias support.
 
 ## Features ✨  
@@ -14,7 +12,7 @@ A lightweight Chromium-based browser extension that shortens long URLs with cust
 ## Installation  
 
 ### Method 1: Load Unpacked Extension  
-1. Download the [latest release](https://github.com/HarshithIITG/Trimr/releases)  
+1. Download the [latest release](https://github.com/HarshithIITG/Trimr/releases/tag/trimr_v1)  
 2. Unzip the downloaded file  
 3. Load in Chrome/Edge:  
    - Navigate to `chrome://extensions`  
