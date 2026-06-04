@@ -1,4 +1,4 @@
-const backendUrl = "https://trimr.onrender.com";
+const backendUrl = "http://localhost:5000";
 
 // Get current tab URL when popup loads
 document.addEventListener('DOMContentLoaded', function() {
